@@ -9,14 +9,16 @@ import Footer from './components/Footer'
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white text-gray-900 font-sans">
+    <div className="min-h-screen bg-surface text-on-surface font-body selection:bg-tertiary selection:text-on-tertiary">
       <Navbar />
-      <Hero />
-      <Challenge />
-      <Solution />
-      <Implementation />
-      <Impact />
-      <Team />
+      <main className="max-w-[1920px] mx-auto px-6 sm:px-12 py-16">
+        <Hero />
+        <Challenge />
+        <Solution />
+        <Implementation />
+        <Impact />
+        <Team />
+      </main>
       <Footer />
     </div>
   )
